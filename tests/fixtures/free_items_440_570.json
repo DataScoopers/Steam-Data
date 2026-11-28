@@ -1,0 +1,808 @@
+[
+ {
+  "item_type": 0,
+  "id": 440,
+  "success": 1,
+  "visible": true,
+  "name": "Team Fortress 2",
+  "store_url_path": "app/440/Team_Fortress_2",
+  "store_url_slug": "Team_Fortress_2",
+  "appid": 440,
+  "type": 0,
+  "is_free": true,
+  "related_items": {
+   "provides_engine_appid": [
+    216,
+    440
+   ]
+  },
+  "tagids": [
+   113,
+   620519,
+   3859,
+   1663,
+   1774,
+   19,
+   4155,
+   4136,
+   5711,
+   3839,
+   3843,
+   3878,
+   4195,
+   4202,
+   1685,
+   1719,
+   5752,
+   1708,
+   4562,
+   1702
+  ],
+  "categories": {
+   "supported_player_categoryids": [
+    1,
+    27
+   ],
+   "feature_categoryids": [
+    22,
+    29,
+    13,
+    30,
+    35,
+    66,
+    67,
+    68,
+    69,
+    70,
+    8,
+    15,
+    17,
+    14,
+    41,
+    42
+   ],
+   "controller_categoryids": [
+    18
+   ]
+  },
+  "reviews": {
+   "summary_filtered": {
+    "review_count": 1262229,
+    "percent_positive": 91,
+    "review_score": 8,
+    "review_score_label": "Very Positive"
+   },
+   "summary_language_specific": {
+    "review_count": 746990,
+    "percent_positive": 90,
+    "review_score": 8,
+    "review_score_label": "Very Positive"
+   },
+   "counts_all_purchases": true
+  },
+  "basic_info": {
+   "short_description": "Nine distinct classes provide a broad range of tactical abilities and personalities.  Constantly updated with new game modes, maps, equipment and, most importantly, hats!",
+   "publishers": [
+    {
+     "name": "Valve",
+     "creator_clan_account_id": 4
+    }
+   ],
+   "developers": [
+    {
+     "name": "Valve",
+     "creator_clan_account_id": 4
+    }
+   ],
+   "capsule_headline": "Just Updated!"
+  },
+  "tags": [
+   {
+    "tagid": 113,
+    "weight": 2216
+   },
+   {
+    "tagid": 620519,
+    "weight": 2139
+   },
+   {
+    "tagid": 3859,
+    "weight": 813
+   },
+   {
+    "tagid": 1663,
+    "weight": 564
+   },
+   {
+    "tagid": 1774,
+    "weight": 458
+   },
+   {
+    "tagid": 19,
+    "weight": 433
+   },
+   {
+    "tagid": 4155,
+    "weight": 361
+   },
+   {
+    "tagid": 4136,
+    "weight": 344
+   },
+   {
+    "tagid": 5711,
+    "weight": 344
+   },
+   {
+    "tagid": 3839,
+    "weight": 287
+   },
+   {
+    "tagid": 3843,
+    "weight": 265
+   },
+   {
+    "tagid": 3878,
+    "weight": 255
+   },
+   {
+    "tagid": 4195,
+    "weight": 255
+   },
+   {
+    "tagid": 4202,
+    "weight": 244
+   },
+   {
+    "tagid": 1685,
+    "weight": 211
+   },
+   {
+    "tagid": 1719,
+    "weight": 198
+   },
+   {
+    "tagid": 5752,
+    "weight": 180
+   },
+   {
+    "tagid": 1708,
+    "weight": 145
+   },
+   {
+    "tagid": 4562,
+    "weight": 143
+   },
+   {
+    "tagid": 1702,
+    "weight": 134
+   }
+  ],
+  "release": {
+   "steam_release_date": 1191999600,
+   "original_release_date": 1191999600
+  },
+  "platforms": {
+   "windows": true,
+   "steamos_linux": true,
+   "vr_support": {},
+   "steam_deck_compat_category": 2,
+   "steam_os_compat_category": 2,
+   "steam_frame_compat_category": 1,
+   "steam_machine_compat_category": 2
+  },
+  "purchase_options": [
+   {
+    "packageid": 469,
+    "purchase_option_name": "The Orange Box",
+    "final_price_in_cents": "1999",
+    "formatted_final_price": "$19.99",
+    "user_can_purchase_as_gift": true,
+    "hide_discount_pct_for_compliance": false,
+    "included_game_count": 4,
+    "must_purchase_as_set": false,
+    "package_group": "default",
+    "price_cannot_be_displayed_as_discount": false
+   }
+  ],
+  "supported_languages": [
+   {
+    "elanguage": 0,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": true,
+    "subtitles": false
+   },
+   {
+    "elanguage": 13,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 14,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 15,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 2,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 1,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 3,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 10,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 16,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 12,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 11,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 8,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 6,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 5,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 17,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 7,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 4,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 19,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 18,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 22,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 21,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 24,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 23,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 20,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 9,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 26,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 27,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   }
+  ],
+  "package_groups": [
+   {
+    "name": "default"
+   },
+   {
+    "name": "subscriptions",
+    "display_type": 1
+   }
+  ]
+ },
+ {
+  "item_type": 0,
+  "id": 570,
+  "success": 1,
+  "visible": true,
+  "name": "Dota 2",
+  "store_url_path": "app/570/Dota_2",
+  "store_url_slug": "Dota_2",
+  "appid": 570,
+  "type": 0,
+  "is_free": true,
+  "content_descriptorids": [
+   5
+  ],
+  "tagids": [
+   113,
+   1718,
+   3859,
+   9,
+   5055,
+   5711,
+   3878,
+   19,
+   3843,
+   1775,
+   4026,
+   1685,
+   1676,
+   122,
+   1645,
+   1684,
+   4747,
+   4711,
+   4231,
+   599
+  ],
+  "categories": {
+   "supported_player_categoryids": [
+    1,
+    9
+   ],
+   "feature_categoryids": [
+    29,
+    30,
+    40,
+    35,
+    66,
+    67,
+    68,
+    8,
+    63
+   ]
+  },
+  "reviews": {
+   "summary_filtered": {
+    "review_count": 2832922,
+    "percent_positive": 80,
+    "review_score": 8,
+    "review_score_label": "Very Positive"
+   },
+   "summary_language_specific": {
+    "review_count": 846640,
+    "percent_positive": 87,
+    "review_score": 8,
+    "review_score_label": "Very Positive"
+   },
+   "counts_all_purchases": true
+  },
+  "basic_info": {
+   "short_description": "Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that ensure a constant evolution of gameplay, features, and heroes, Dota 2 has taken on a life of its own.",
+   "publishers": [
+    {
+     "name": "Valve",
+     "creator_clan_account_id": 4
+    }
+   ],
+   "developers": [
+    {
+     "name": "Valve",
+     "creator_clan_account_id": 4
+    }
+   ],
+   "franchises": [
+    {
+     "name": "Dota",
+     "creator_clan_account_id": 40102679
+    }
+   ],
+   "featured_creator_home_clan_account_ids": [
+    40102679
+   ],
+   "first_franchise_clan_account_id": 40102679
+  },
+  "tags": [
+   {
+    "tagid": 113,
+    "weight": 3006
+   },
+   {
+    "tagid": 1718,
+    "weight": 1019
+   },
+   {
+    "tagid": 3859,
+    "weight": 779
+   },
+   {
+    "tagid": 9,
+    "weight": 723
+   },
+   {
+    "tagid": 5055,
+    "weight": 598
+   },
+   {
+    "tagid": 5711,
+    "weight": 554
+   },
+   {
+    "tagid": 3878,
+    "weight": 422
+   },
+   {
+    "tagid": 19,
+    "weight": 401
+   },
+   {
+    "tagid": 3843,
+    "weight": 378
+   },
+   {
+    "tagid": 1775,
+    "weight": 308
+   },
+   {
+    "tagid": 4026,
+    "weight": 276
+   },
+   {
+    "tagid": 1685,
+    "weight": 221
+   },
+   {
+    "tagid": 1676,
+    "weight": 210
+   },
+   {
+    "tagid": 122,
+    "weight": 194
+   },
+   {
+    "tagid": 1645,
+    "weight": 193
+   },
+   {
+    "tagid": 1684,
+    "weight": 191
+   },
+   {
+    "tagid": 4747,
+    "weight": 151
+   },
+   {
+    "tagid": 4711,
+    "weight": 140
+   },
+   {
+    "tagid": 4231,
+    "weight": 125
+   },
+   {
+    "tagid": 599,
+    "weight": 101
+   }
+  ],
+  "release": {
+   "steam_release_date": 1373389200,
+   "original_release_date": 0
+  },
+  "platforms": {
+   "windows": true,
+   "mac": true,
+   "steamos_linux": true,
+   "vr_support": {},
+   "steam_deck_compat_category": 2,
+   "steam_os_compat_category": 2,
+   "steam_frame_compat_category": 1,
+   "steam_machine_compat_category": 2
+  },
+  "game_rating": {
+   "content_survey_notes": "Dota 2 includes fantasy violence, use of alcohol, and mild partial nudity."
+  },
+  "supported_languages": [
+   {
+    "elanguage": 23,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 19,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 13,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 14,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 0,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": true,
+    "subtitles": false
+   },
+   {
+    "elanguage": 15,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 2,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 1,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 24,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 18,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 3,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 10,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 4,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": true,
+    "subtitles": false
+   },
+   {
+    "elanguage": 16,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 12,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 11,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 22,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 20,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 8,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 6,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": true,
+    "subtitles": false
+   },
+   {
+    "elanguage": 5,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 17,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 9,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 7,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 21,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 26,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 27,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   },
+   {
+    "elanguage": 28,
+    "eadditionallanguage": -1,
+    "supported": true,
+    "full_audio": false,
+    "subtitles": false
+   }
+  ],
+  "package_groups": [
+   {
+    "name": "default"
+   },
+   {
+    "name": "subscriptions"
+   }
+  ]
+ }
+]
