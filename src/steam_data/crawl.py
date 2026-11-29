@@ -20,7 +20,7 @@ GET_CATEGORIES = f"{STORE_BASE}/IStoreBrowseService/GetStoreCategories/v1/"
 BATCH_SIZE = 100
 MAX_ATTEMPTS = 6
 MAX_CONSECUTIVE_429 = 3
-DEFAULT_UA = "Steam-Data/0.1 (https://github.com/Sudo-Ivan/Steam-Data; team@quad4.io)"
+DEFAULT_UA = "Steam-Data/0.1 (https://github.com/DataScoopers/Steam-Data; team@quad4.io)"
 
 DATA_REQUEST = {
     "include_basic_info": True,
